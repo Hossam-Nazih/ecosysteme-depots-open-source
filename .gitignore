@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.db
+data/raw/*.db-journal
+
+# report: delivered separately
+rapport/
+Rapport_*.pdf
+notebooks/*_avancement.ipynb

@@ -1,0 +1,19 @@
+# --- Step 1: collection ---
+requests>=2.31
+python-dotenv>=1.0
+tqdm>=4.66
+
+# --- Steps 2-5: processing & mining ---
+pandas>=2.1
+numpy>=1.26
+mlxtend>=0.23          # Apriori / FP-Growth / association rules
+scikit-learn>=1.4      # TF-IDF, K-Means, hierarchical clustering, PCA, t-SNE
+scipy>=1.11
+networkx>=3.2          # technology co-occurrence graph + Louvain communities
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- notebooks ---
+# Jupyter itself comes from Anaconda; we only need the kernel so Anaconda's
+# Jupyter can run notebooks with THIS venv's packages.
+ipykernel>=6.29

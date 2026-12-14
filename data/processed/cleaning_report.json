@@ -1,0 +1,10 @@
+{
+  "repos_collected": 6017,
+  "removed_not_found_or_error": 0,
+  "removed_resource_list_tutorial": 203,
+  "removed_no_dependency_file": 1771,
+  "removed_less_than_2_packages": 330,
+  "repos_kept": 3713,
+  "distinct_technologies": 7722,
+  "median_techs_per_repo": 13.0
+}

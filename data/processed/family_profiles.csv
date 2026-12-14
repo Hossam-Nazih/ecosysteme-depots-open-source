@@ -1,0 +1,7 @@
+cluster,family,projects,characteristic technologies (share in cluster),median stars,median year,% pytest,% CI,examples
+0,DL research (vision),891,"torchvision 55%, opencv 48%, pillow 45%, torch 72%, tqdm 57%, pyyaml 26%, matplotlib 54%, scipy 50%, numpy 78%",263,2021,8,12,"CorentinJ/Real-Time-Voice-Cloning, ultralytics/yolov5, TencentARC/GFPGAN"
+1,Scientific / classic ML packages,797,"setuptools 84%, github-actions 48%, scikit-learn 38%, pandas 38%, numpy 72%, scipy 39%, tqdm 27%, matplotlib 27%, torch 25%",344,2019,18,48,"huggingface/transformers, pytorch/pytorch, scikit-learn/scikit-learn"
+2,Engineered libraries,629,"sphinx 43%, mypy 28%, pytest-cov 62%, ruff 43%, black 34%, uv 26%, pytest 93%, pre-commit 53%, citation-cff 27%",354,2020,93,93,"ultralytics/ultralytics, roboflow/supervision, pandas-dev/pandas"
+3,TensorFlow / Keras era,406,"keras 38%, tensorflow 91%, h5py 26%, numpy 82%, scikit-learn 37%, matplotlib 43%, scipy 42%, setuptools 35%, pandas 29%",278,2018,8,10,"keras-team/keras, davidsandberg/facenet, tonybeltramelli/pix2code"
+4,LLM / HuggingFace,307,"accelerate 43%, sentencepiece 31%, datasets 40%, transformers 90%, huggingface-hub 27%, einops 31%, wandb 26%, torch 75%, tqdm 51%",392,2023,30,42,"AUTOMATIC1111/stable-diffusion-webui, rohitg00/ai-engineering-from-scratch, tatsu-lab/stanford_alpaca"
+5,AI apps & web services,282,"uvicorn 38%, fastapi 38%, python-dotenv 31%, pydantic 41%, docker 42%, uv 27%, requests 48%, ruff 29%, pyyaml 40%",346,2023,50,65,"paperless-ngx/paperless-ngx, gradio-app/gradio, babysor/MockingBird"
